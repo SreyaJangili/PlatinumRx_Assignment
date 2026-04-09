@@ -1,0 +1,7 @@
+def remove_duplicates(s):
+    res=""
+    for new in s:
+        if new not in res:
+            res+=new
+    return res
+print(remove_duplicates("programming"))

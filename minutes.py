@@ -1,0 +1,8 @@
+def convert_minutes(minutes):
+    hrs=minutes//60
+    mins=minutes%60
+    if hrs>60:
+        return f"{hrs} hr{'s' if hrs>1 else ''} {mins} minutes"
+    else:
+        return f"{mins} minutes"
+print(convert_minutes(130))
